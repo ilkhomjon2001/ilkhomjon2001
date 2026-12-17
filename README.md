@@ -48,10 +48,10 @@
 | **URFON** | All-in-one platform for a learning centre — four portals (admin, teacher, parent, student), a Telegram bot for daily and monthly parent reports, turnstile-based automatic attendance and a full audit log | Fastify 5 · Prisma 6 · PostgreSQL 17 · React 19 · Vite · Tailwind · Docker + Caddy | [Code](https://github.com/ilkhomjon2001/urfon_platform) |
 | **SmartTex** | Digital twin of a textile korxona: IoT devices stream live production data, AI raises alerts, operators follow everything from a Telegram mini app | ESP32 · Telegram Mini App · Vercel | 🔒 Private |
 | **Robbit Yo'riqnoma** | Onboarding handbook for teachers — guidelines, lesson standards and internal processes in one place | TypeScript · Web | [Code](https://github.com/ilkhomjon2001/Robbit) |
-| **Reading Book** | Interactive reading app for kids — stories with built-in exercises | TypeScript | [Code](https://github.com/ilkhomjon2001/Reading-book) |
-| **Round-Up Extension** | Companion app for the *Round Up Starter* coursebook — extra practice mapped to each unit | TypeScript | [Code](https://github.com/ilkhomjon2001/reading-book-for-round-up) |
+| **Reading Book** | Interactive reading app for kids — stories with built-in exercises | TypeScript | [🌐 Live](https://reading-book-psl.vercel.app) · [Code](https://github.com/ilkhomjon2001/Reading-book) |
+| **Round-Up Extension** | Companion app for the *Round Up Starter* coursebook — extra practice mapped to each unit | TypeScript | [🌐 Live](https://reading-book-for-round-up.vercel.app) · [Code](https://github.com/ilkhomjon2001/reading-book-for-round-up) |
 | **IELTS Yordamchi** | Study assistant for IELTS candidates — practice, tracking and feedback | TypeScript | 🔒 Private |
-| **Robbit Monopoly** | Fully customizable Monopoly for the classroom — teachers swap in their own board, cards and rules | TypeScript | [Code](https://github.com/ilkhomjon2001/robbit-monopoly) |
+| **Robbit Monopoly** | Fully customizable Monopoly for the classroom — teachers swap in their own board, cards and rules | TypeScript | [🌐 Live](https://robbit-monopoly.vercel.app) · [Code](https://github.com/ilkhomjon2001/robbit-monopoly) |
 
 ---
 
